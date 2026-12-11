@@ -18,7 +18,7 @@
   ],
   "dependencies": {
     "nan": "^2.26.2",
-    "node-gyp": "^12.3.0"
+    "node-gyp": "^13.2.0"
   },
   "directories": {
     "test": "test"
